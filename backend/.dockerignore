@@ -1,0 +1,6 @@
+node_modules
+.env
+.git
+Dockerfile
+Dockerfile.sin-optimizar
+.dockerignore
