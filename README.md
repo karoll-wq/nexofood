@@ -15,7 +15,7 @@ ode:20-alpine) que gestiona el catálogo de platos y se conecta a MySQL usando v
 ## Cómo desplegar
 1. Clonar el repositorio:
    ```bash
-   git clone <URL_DEL_REPOSITORIO>
+   git clone https://github.com/karoll-wq/nexofood.git
    cd nexofood
    ```
 2. Copiar .env.example a .env y completar los valores deseados:
